@@ -164,7 +164,7 @@ void exibirDado(int p) {
 }
 
 int obterPosicao(int quantidade) {
-	return numeroAleatorio(0, quantidade-1);
+	return numeroAleatorio(0, quantidade-1) % quantidade + 1;
 }
 
 double start, finish, elapsed;
@@ -220,6 +220,7 @@ int main(int argc, char *argv[]) {
 				finish = (double) clock();
 				elapsed = finish - start;
                 printf("\nForam utilizados %.2f clocks", elapsed);
+                imprimir();
 				break;
 			case 3:
 				inicializar();
